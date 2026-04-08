@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^contact-us\.html$ contact-us.php [L]
